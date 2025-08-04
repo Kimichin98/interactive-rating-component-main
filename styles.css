@@ -1,0 +1,43 @@
+body{
+  font-family: Overpass, sans-serif;
+  background-color: hsl(216, 12%, 8%);
+  color: white;
+}
+
+.main-container{
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  margin-top: 100px;
+  height: 50vh;
+  width: 50vh;
+  border: white solid 1px;
+}
+
+.star-icon-container{
+  background-color: hsl(213, 19%, 18%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  margin: 0;
+}
+
+
+
+.attribution{
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  text-align: center;
+}
