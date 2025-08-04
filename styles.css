@@ -8,29 +8,88 @@ body{
   display: flex;
   position: relative;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
   justify-self: center;
   margin-top: 100px;
   height: 50vh;
   width: 50vh;
-  border: white solid 1px;
+  background-color: hsl(215, 19%, 12%);
+  border-radius: 15px;
 }
 
 .star-icon-container{
-  background-color: hsl(213, 19%, 18%);
-  width: 30px;
-  height: 30px;
+  background-color: hsl(207, 18%, 24%);
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   position: absolute;
   top: 1.5rem;
-  left: 1.5rem;
+  left: 16px;
   margin: 0;
 }
 
+.star-icon{
+  width: 13px;
+  height: 13px;
+}
+
+.main-title{
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 50px;
+  font-family: Overpass, sans-serif;
+  margin-left: 16px;
+}
+
+.main-text{
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 0.5rem;
+  font-family: Overpass, sans-serif;
+  margin-left: 16px;
+  margin-right: 16px;
+  color: hsl(217, 12%, 63%);
+}
+
+.rating-form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.rating-button{
+  width: 40px;
+  height: 40px;
+  background-color: hsl(207, 18%, 24%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  margin: 0.5rem;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Overpass, sans-serif;
+}
+
+.submit-button{
+  margin-top: 20px;
+  border-radius: 20px;
+  background-color: hsl(25, 97%, 53%);
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Overpass, sans-serif;
+  width: 280px;
+}
 
 
 .attribution{
