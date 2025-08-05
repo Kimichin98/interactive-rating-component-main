@@ -114,15 +114,6 @@ body{
 }
 
 
-.attribution{
-  position: fixed;
-  bottom: 1rem;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 11px;
-  text-align: center;
-}
-
 .thank-you-state{
   display: flex;
   position: relative;
@@ -176,4 +167,17 @@ body{
   margin-left: 16px;
   margin-right: 16px;
   color: hsl(217, 12%, 63%);
+}
+
+span.colorlink{
+  color: rgba(199, 110, 62, 0.838);
+}
+
+.attribution{
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  text-align: center;
 }
